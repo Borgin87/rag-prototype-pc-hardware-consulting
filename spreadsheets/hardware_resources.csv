@@ -1,0 +1,20 @@
+title,url,type,description
+NVIDIA Ampere Architecture (GA102) whitepaper,https://www.nvidia.com/content/PDF/nvidia-ampere-ga-102-gpu-architecture-whitepaper-v2.pdf,PDF - GPU architecture whitepaper (Ampere GA102)
+NVIDIA Ampere A100 Architecture whitepaper,https://images.nvidia.com/aem-dam/en-zz/Solutions/data-center/nvidia-ampere-architecture-whitepaper.pdf,PDF - A100 Tensor Core GPU architecture
+NVIDIA A100 Datasheet,https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-nvidia-us-2188504-web.pdf,PDF - A100 specifications/datasheet
+AMD CDNA 4 Architecture whitepaper,https://www.amd.com/content/dam/amd/en/documents/instinct-tech-docs/white-papers/amd-cdna-4-architecture-whitepaper.pdf,PDF - AMD CDNA 4 architecture (recent)
+AMD CDNA 3 Architecture whitepaper,https://www.amd.com/content/dam/amd/en/documents/instinct-tech-docs/white-papers/amd-cdna-3-white-paper.pdf,PDF - AMD CDNA 3 architecture
+AMD CDNA 2 Architecture whitepaper,https://www.amd.com/content/dam/amd/en/documents/instinct-business-docs/white-papers/amd-cdna2-white-paper.pdf,PDF - AMD CDNA 2 architecture
+Intel Xe-HPG Architecture whitepaper,https://cdrdv2-public.intel.com/758302/introduction-to-the-xe-hpg-architecture-white-paper.pdf,PDF - Intel Xe-HPG architecture whitepaper
+Intel: Unlocking the AI Power of Intel Arc (deep dive),https://builders.intel.com/docs/networkbuilders/unlocking-the-ai-power-of-intel-arc-gpu-for-the-edge-a-deep-dive-into-hardware-and-software-enablement-1742810916.pdf,PDF - Intel Arc and Xe HPG deep dive
+Inside the NVIDIA Ampere Architecture (GTC presentation PDF),https://developer.download.nvidia.com/video/gputechconf/gtc/2020/presentations/s21730-inside-the-nvidia-ampere-architecture.pdf,PDF - GTC presentation on Ampere
+DRAM 101 (Rutronik / ATP ebook),https://www.rutronik.com/fileadmin/rutronik/Supplier/ATP/ATP_ebook_DRAM_101_v1.pdf,PDF - introductory guide to DRAM technology
+TI / JESD79 DDR4 (community copy),https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/JESD79_2D00_4.pdf,PDF - JESD79 (DDR4) standard copy hosted on TI forum (community file)
+Graphics Card Database (Google Sheets) - maintained by Nathan Mayer,https://docs.google.com/spreadsheets/d/1xlIPQsfFyjVLvcmrqEEJill_pbrAHGNZubYPKQEJUC0/edit?usp=sharing,Google Sheet - GPU spec database (community-maintained)
+PC Part Dataset (GitHub) - scraped PCPartPicker,https://github.com/docyx/pc-part-dataset,GitHub repo with PCPartPicker-scraped dataset (JSON/CSV available)
+PcPartPicker Scraper (Apify) - downloadable CSV/Excel,https://apify.com/matyascimbulka/pcpartpicker-scraper,Apify scraper with export options (HTML/JSON/CSV/Excel)
+Kaggle: CPU and GPU stats dataset (TechPowerUp scrape),https://www.kaggle.com/datasets/baraazaid/cpu-and-gpu-stats,Kaggle dataset: CPUs and GPUs scraped from TechPowerUp
+Compute price trends / Colab with TechPowerUp price data,https://colab.research.google.com/drive/1eX1OZrmCFJfCgs2eH4X2xj4HCcjyun03,Colab notebook tracking GPU price trends (uses TechPowerUp)
+Microarch / WikiChip (architecture reference),https://en.wikichip.org/,Website/wiki with CPU/GPU microarchitecture references and block diagrams
+GPU Architectures lecture (EU project PDF),https://ec.europa.eu/programmes/erasmus-plus/project-result-content/52dfac24-28e9-4379-8f28-f8ed05e225e0/lec03_gpu_architectures.pdf,PDF - lecture on GPU architectures (educational)
+Basic Computer Architecture (academic lecture notes PDF),https://www.cse.iitd.ac.in/~srsarangi/archbook/archbook.pdf,PDF - basic computer architecture lecture notes (full book-like)
